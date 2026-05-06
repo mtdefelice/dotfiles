@@ -1,0 +1,36 @@
+[language-server.ruff]
+command = "ruff"
+args = ["server"]
+
+[[language]]
+name = "python"
+language-servers = [ "ruff" ]
+formatter = { command = "ruff", args = ["format", "--line-length", "88", "-"] }
+auto-format = false
+
+[[language]]
+name = "cpp"
+language-servers = [ "clangd" ]
+formatter = { command = 'clang-format', args = ["--style=Google"] } 
+auto-format = false
+
+[language-server.clangd]
+command = "clangd"
+args = [
+  "--background-index",
+  "--clang-tidy",
+  "--completion-style=detailed",
+  "--header-insertion=never",
+  "--fallback-style=Google"
+]
+
+[language.debugger]
+name = "lldb-dap"
+transport = "stdio"
+command = "lldb-dap-18"
+
+[[language.debugger.templates]]
+name = "binary"
+request = "launch"
+completion = [ { name = "binary", completion = "filename" } ]
+args = { program = "{0}" }

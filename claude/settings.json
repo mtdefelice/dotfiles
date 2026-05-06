@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)", "Bash(git diff *)", "Bash(git log *)",
+      "Bash(rg *)", "Bash(fdfind *)",
+      "Read(./**)"
+    ],
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Bash(rm -rf *)"]
+  },
+  "env": {
+    "USE_BUILTIN_RIPGREP": "0",
+    "ENABLE_LSP_TOOL": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "enabledPlugins": {
+    "typescript-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "clangd-lsp@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "cartographer-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "kingbootoshi/cartographer"
+      }
+    }
+  }
+}

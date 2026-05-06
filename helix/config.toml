@@ -1,0 +1,46 @@
+theme = "onedarker"
+
+[keys.normal]
+# Vim
+"{" = ["goto_prev_paragraph", "collapse_selection"]
+"}" = ["goto_next_paragraph", "collapse_selection"]
+0 = "goto_line_start"
+"^" = "goto_first_nonwhitespace"
+"$" = "extend_to_line_end"
+"*" = ["move_char_right", "move_prev_word_start", "move_next_word_end", "search_selection", "search_next"]
+G = "goto_file_end"
+V = ["select_mode", "extend_to_line_bounds"]
+X = ["extend_line_up", "extend_to_line_bounds"]
+A-x = "extend_to_line_bounds"
+
+[keys.select]
+# Vim
+"{" = ["goto_prev_paragraph", "collapse_selection"]
+"}" = ["goto_next_paragraph", "collapse_selection"]
+0 = "goto_line_start"
+"^" = "goto_first_nonwhitespace"
+"$" = "extend_to_line_end"
+G = "goto_file_end"
+X = ["extend_line_up", "extend_to_line_bounds"]
+A-x = "extend_to_line_bounds"
+
+[editor]
+bufferline = "multiple"
+true-color = true
+# auto-completion = false
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[editor.lsp]
+auto-signature-help = false
+display-messages = true
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name"]
+right = ["selections", "position", "position-percentage"]
